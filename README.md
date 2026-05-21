@@ -82,10 +82,4 @@ All data sourced from publicly available SEC filings:
 
 ---
 
-## Related Projects
-
-- [NVIDIA Equity Research & Valuation (DCF + Comps)](https://github.com/JacobYuuuu) — Full DCF model, sensitivity analysis, and trading comps on NVDA
-
----
-
 *For educational purposes only. Not investment advice.*
